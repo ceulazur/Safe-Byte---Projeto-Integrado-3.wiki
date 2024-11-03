@@ -1,5 +1,3 @@
-## Ferramentas
+Nosso projeto é um aplicativo voltado para ajudar pessoas com algum tipo de restrição alimentar.
 
-* Github: documentação, repositório e organização de tarefas 
-* WhatsApp: comunicação entre os membros da equipe
-
+Buscamos oferecer suporte para que nossos usuários tenham um verdadeiro "guia de sobrevivência para alérgicos" sempre ao alcance, na palma de suas mãos.
