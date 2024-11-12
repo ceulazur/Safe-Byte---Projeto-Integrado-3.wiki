@@ -1,0 +1,2 @@
+* [Histórias do Usuário](https://docs.google.com/document/d/1x8J2QtLBkOfCtlL_cVah7xwtT_Pi9UyNJyBolVRpK1M/edit?usp=sharing)
+* [Protótipo Figma](https://www.figma.com/design/OtdjnmB5dTqh7VAC1ruojy/P3---Alergias?node-id=0-1&t=46i5wCWOnqVxEHQP-1)
