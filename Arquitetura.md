@@ -1,4 +1,6 @@
-- Diagrama: https://www.figma.com/board/ycR36lmY9f7fHewhRwCZgF/Architecture-Diagram-Example---Multiplayer-(Community)?node-id=0-1&t=JA5Ff7MJkkYqS5g8-1
+- Diagrama:
+
+![image](https://github.com/user-attachments/assets/1b6f9339-201a-4bc6-a63c-0a96c3809ca8)
 
 
 #### Referências
